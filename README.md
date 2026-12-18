@@ -1,7 +1,7 @@
-<a href="https://yspark.vercel.app"><img src="./assets/banner.webp" width="100%" alt="박유성 Yusung Park. 흩어진 고객 데이터를 하나의 고객으로 잇는 데이터 엔지니어. 고객 데이터 반영 일 배치에서 10분, 배치 SQL 성능 최대 4배, 실시간 함수 25초에서 5초, K Car 고객 240만에서 통합 고객 160만"></a>
+<a href="https://yspark-portfolio.vercel.app"><img src="./assets/banner.webp" width="100%" alt="박유성 Yusung Park. 흩어진 고객 데이터를 하나의 고객으로 잇는 데이터 엔지니어. 고객 데이터 반영 일 배치에서 10분, 배치 SQL 성능 최대 4배, 실시간 함수 25초에서 5초, K Car 고객 240만에서 통합 고객 160만"></a>
 
 <p>
-  <a href="https://yspark.vercel.app"><img src="https://img.shields.io/badge/Portfolio-yspark.vercel.app-2f6fb3?style=flat-square&logo=vercel&logoColor=white&labelColor=111725" alt="Portfolio"></a>
+  <a href="https://yspark-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-yspark--portfolio.vercel.app-2f6fb3?style=flat-square&logo=vercel&logoColor=white&labelColor=111725" alt="Portfolio"></a>
   <a href="mailto:qkrdbtjd016@gmail.com"><img src="https://img.shields.io/badge/Email-qkrdbtjd016%40gmail.com-2f6fb3?style=flat-square&logo=gmail&logoColor=white&labelColor=111725" alt="Email"></a>
   <a href="https://solved.ac/profile/ad9720"><img src="https://img.shields.io/badge/solved.ac-ad9720-2f6fb3?style=flat-square&labelColor=111725" alt="solved.ac"></a>
 </p>
@@ -18,11 +18,11 @@
 
 | 성과 | 프로젝트 |
 | :-- | :-- |
-| **월 약 110만 건** | [바디프랜드 Salesforce 보안 감사 리포트](https://yspark.vercel.app/#case-bfsec) · PM<br><sub>3개 시스템 감사 로그 수집(Service Cloud 이벤트 월 약 110만 건), 점검표 10개 항목 월간 리포트 자동화</sub> |
-| **240만 → 160만** | [K Car 데이터 통합 플랫폼](https://yspark.vercel.app/#case-kcar)<br><sub>6개 채널 이력 데이터로 고객 키를 만들어 고객 240만 건을 160만 명으로 통합</sub> |
+| **월 약 110만 건** | [바디프랜드 Salesforce 보안 감사 리포트](https://yspark-portfolio.vercel.app/#case-bfsec) · PM<br><sub>3개 시스템 감사 로그 수집(Service Cloud 이벤트 월 약 110만 건), 점검표 10개 항목 월간 리포트 자동화</sub> |
+| **240만 → 160만** | [K Car 데이터 통합 플랫폼](https://github.com/yspark9720/data-platform-project)<br><sub>6개 채널 이력 데이터로 고객 키를 만들어 고객 240만 건을 160만 명으로 통합</sub> |
 | **일 배치 → 10분** | [GS건설 실시간 고객 통합](https://github.com/yspark9720/cdc-customer-integration-project)<br><sub>Debezium CDC → Kafka Streams → PostgreSQL, Airflow 10분 증분 통합</sub> |
-| **약 4배** | [GS건설 고객통합 플랫폼](https://yspark.vercel.app/#case-gsplat)<br><sub>연쇄 배치의 롱쿼리·데드락 튜닝으로 쿼리 성능 개선</sub> |
-| **25초 → 5초** | [자이S&D 고객통합 플랫폼](https://yspark.vercel.app/#case-xi)<br><sub>실시간 고객 통합 함수 튜닝</sub> |
+| **약 4배** | GS건설 고객통합 플랫폼<br><sub>연쇄 배치의 롱쿼리·데드락 튜닝으로 쿼리 성능 개선</sub> |
+| **25초 → 5초** | 자이S&D 고객통합 플랫폼<br><sub>실시간 고객 통합 함수 튜닝</sub> |
 
 ## 🛠 Tech Stack
 
@@ -75,4 +75,4 @@
 
 ---
 
-<sub>프로젝트별 자세한 이야기는 [포트폴리오](https://yspark.vercel.app)에 정리해 두었어요.</sub>
+<sub>프로젝트별 자세한 이야기는 [포트폴리오](https://yspark-portfolio.vercel.app)에 정리해 두었어요.</sub>
