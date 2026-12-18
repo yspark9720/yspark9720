@@ -20,7 +20,7 @@
 | :-- | :-- |
 | **월 약 110만 건** | [바디프랜드 Salesforce 보안 감사 리포트](https://yspark.vercel.app/#case-bfsec) · PM<br><sub>3개 시스템 감사 로그 수집(Service Cloud 이벤트 월 약 110만 건), 점검표 10개 항목 월간 리포트 자동화</sub> |
 | **240만 → 160만** | [K Car 데이터 통합 플랫폼](https://yspark.vercel.app/#case-kcar)<br><sub>6개 채널 이력 데이터로 고객 키를 만들어 고객 240만 건을 160만 명으로 통합</sub> |
-| **일 배치 → 10분** | [GS건설 실시간 고객 통합](https://yspark.vercel.app/#case-gsrt)<br><sub>Debezium CDC → Kafka Streams → PostgreSQL, Airflow 10분 증분 통합</sub> |
+| **일 배치 → 10분** | [GS건설 실시간 고객 통합](https://github.com/yspark9720/cdc-customer-integration-project)<br><sub>Debezium CDC → Kafka Streams → PostgreSQL, Airflow 10분 증분 통합</sub> |
 | **약 4배** | [GS건설 고객통합 플랫폼](https://yspark.vercel.app/#case-gsplat)<br><sub>연쇄 배치의 롱쿼리·데드락 튜닝으로 쿼리 성능 개선</sub> |
 | **25초 → 5초** | [자이S&D 고객통합 플랫폼](https://yspark.vercel.app/#case-xi)<br><sub>실시간 고객 통합 함수 튜닝</sub> |
 
